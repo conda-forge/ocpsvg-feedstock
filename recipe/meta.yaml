@@ -25,7 +25,7 @@ requirements:
     - setuptools-scm >=6.2
     - pip
   run:
-    - ocp >=7.8.1,<7.9
+    - ocp >=7.9,<8.0
     - python >={{ python_min }}
     - svgelements >=1.9.1,<2
 
